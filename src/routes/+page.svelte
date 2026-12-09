@@ -14,8 +14,11 @@
 	import goBoutiqueLogo from '$lib/assets/companies/goboutique.png';
 
 	let playVideo = false;
+	let skipEntrance = false;
 
 	onMount(() => {
+		// A reload mid-page restores scroll, so the entrance would play half off-screen
+		skipEntrance = window.scrollY > 0;
 		const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 		const updateMotion = () => {
 			playVideo = !reducedMotion.matches;
@@ -26,7 +29,10 @@
 	});
 </script>
 
-<div class="intro flex flex-col md:flex-row md:items-center gap-6 md:gap-4 p-4 pt-12 pb-16">
+<div
+	class="intro flex flex-col md:flex-row md:items-center gap-6 md:gap-4 p-4 pt-12 pb-16"
+	class:skip-entrance={skipEntrance}
+>
 	<div class="shrink-0 self-center md:-ml-8">
 		<div class="memoji w-60 md:w-[300px] aspect-square">
 			{#if playVideo}
@@ -292,6 +298,11 @@
 		.intro + :global(.card) {
 			animation: settle calc(0.9s / 1.3 / 1.2) cubic-bezier(0.2, 0.8, 0.2, 1)
 				calc(1.15s / 1.3 / 1.2) both;
+		}
+
+		.skip-entrance :global(*),
+		.intro.skip-entrance + :global(.card) {
+			animation: none;
 		}
 	}
 
