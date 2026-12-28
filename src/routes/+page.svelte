@@ -105,7 +105,8 @@
 			inline
 			href="https://www.bd.nl/tilburg/na-show-in-moskou-wordt-lny-tnz-van-decibel-gehaald-ik-zit-nu-op-de-blaren~afcb0be2/"
 			>European</Link
-		> media.
+		> media. I also discussed it in an interview with
+		<Link inline href="https://youtu.be/THfy-0B3bwY">Deutsche Welle</Link>.
 	</Project>
 	<Project
 		emoji="🍁"
