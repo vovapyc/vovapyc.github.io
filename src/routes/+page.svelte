@@ -95,18 +95,18 @@
 		leaderboard.
 	</Project>
 	<Project emoji="🕊️" title="Played in Russia" href="https://playedinrussia.com?ref=byvova.com">
-		Public database tracking artists who perform in russia after the invasion of Ukraine. This is a
-		personal project: I enjoy going to concerts and believe in sanctions and boycotts against
-		countries that disregard the international order and invade others. My
+		Public database of artists who performed in russia after the invasion of Ukraine. My
 		<Link inline href="https://www.reddit.com/r/UkrainianConflict/s/pmMK7rpAga">Reddit post</Link>
-		about it reached 100,000 views, and the project was featured in
-		<Link inline href="https://www.neformat.com.ua/ru/node/28224">Ukrainian</Link> and
+		about it got 100,000 views. Featured in <Link inline href="https://youtu.be/THfy-0B3bwY"
+			>Deutsche Welle</Link
+		>,
 		<Link
 			inline
 			href="https://www.bd.nl/tilburg/na-show-in-moskou-wordt-lny-tnz-van-decibel-gehaald-ik-zit-nu-op-de-blaren~afcb0be2/"
-			>European</Link
-		> media. I also discussed it in an interview with
-		<Link inline href="https://youtu.be/THfy-0B3bwY">Deutsche Welle</Link>.
+			>Brabants Dagblad</Link
+		> (Dutch regional newspaper) and <Link inline href="https://www.neformat.com.ua/ru/node/28224"
+			>Neformat</Link
+		> (Ukrainian music magazine).
 	</Project>
 	<Project
 		emoji="🍁"
