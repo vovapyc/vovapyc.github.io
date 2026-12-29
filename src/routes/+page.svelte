@@ -97,7 +97,7 @@
 	<Project emoji="🕊️" title="Played in Russia" href="https://playedinrussia.com?ref=byvova.com">
 		Public database of artists who performed in russia after the invasion of Ukraine. My
 		<Link inline href="https://www.reddit.com/r/UkrainianConflict/s/pmMK7rpAga">Reddit post</Link>
-		about it got 100,000 views. I was interviewed by <Link
+		about it got 120,000 views. I was interviewed by <Link
 			inline
 			href="https://youtu.be/THfy-0B3bwY">Deutsche Welle</Link
 		>, and the project was featured in
